@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Sensor Test",
+			"path": "C:/Users/Pau/Documents/PlatformIO/Projects/Sensor Test"
+		},
+		{
+			"name": "ESP32 SENSORS",
+			"path": "C:/Users/Pau/Documents/PlatformIO/Projects/ESP32 SENSORS"
+		}
+	],
+	"settings": {}
+}

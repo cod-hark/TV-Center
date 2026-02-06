@@ -1,0 +1,87 @@
+/* Legacy styles moved from root css/tv.css - archived for reference */
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BASE */
+body {
+  background-color: #0e0e0e;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* CONTENEDOR */
+.tv-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 80px 120px;
+  height: 100%;
+}
+
+/* BLOQUE PRINCIPAL */
+.main-actions {
+  display: flex;
+  gap: 40px;
+}
+
+/* BOTONES */
+.tv-btn {
+  background-color: #1f1f1f;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  color: white;
+  font-size: 42px;
+  padding: 50px 80px;
+  cursor: pointer;
+}
+
+/* BOTÓN PRINCIPAL */
+.tv-btn.primary {
+  background-color: #2563eb;
+  font-size: 48px;
+}
+
+/* BOTONES SECUNDARIOS */
+.tv-btn.secondary {
+  background-color: #2a2a2a;
+}
+
+/* FOCO (MANDO) */
+.tv-btn:focus,
+.tv-chip:focus {
+  outline: none;
+  border-color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* CATEGORÍAS */
+.quick-categories {
+  display: flex;
+  gap: 30px;
+  margin-top: 60px;
+}
+
+/* CHIPS */
+.tv-chip {
+  background-color: #1a1a1a;
+  border: 3px solid transparent;
+  border-radius: 14px;
+  color: white;
+  font-size: 32px;
+  padding: 25px 40px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.tv-footer {
+  font-size: 22px;
+  opacity: 0.6;
+  text-align: center;
+}
